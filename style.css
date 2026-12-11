@@ -1,0 +1,175 @@
+body {
+    background-color: whitesmoke;
+    font-family: Bahnschrift, sans-serif;
+    margin: 0;
+    padding: 15px;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 15px;
+    height: calc(100vh - 30px);
+}
+
+section {
+    background-color: wheat;
+    padding: 15px;
+    border-radius: 15px;
+    overflow: auto;
+}
+
+h1 {
+    display: inline-block;
+    background-color: whitesmoke;
+    padding: 6px 20px;
+    border-radius: 15px;
+    margin: 0 0 10px 0;
+    font-size: 22px;
+}
+
+h2 {
+    font-size: 18px;
+    margin: 0 0 8px 0;
+}
+
+h3 {
+    font-size: 15px;
+    margin: 0 0 4px 0;
+}
+
+p {
+    font-size: 14px;
+    margin: 0 0 8px 0;
+}
+
+.about {
+    display: grid;
+    grid-template-columns: 160px 1fr;
+    gap: 20px;
+}
+
+.photo {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.skills {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    text-align: center;
+}
+
+.skills img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 8px auto;
+}
+
+.box {
+    background-color: whitesmoke;
+    border-radius: 15px;
+    padding: 12px;
+    margin-bottom: 10px;
+}
+
+.skills .box {
+    margin-bottom: 0;
+    padding: 10px;
+}
+
+.box p {
+    margin: 0;
+}
+
+.two {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.timeline {
+    border-left: 4px solid black;
+    padding-left: 12px;
+}
+
+.row {
+    height: 40px;
+    line-height: 40px;
+    padding: 0 12px;
+    font-size: 14px;
+}
+
+.row a {
+    color: black;
+}
+
+
+.icon {
+    width: 24px;
+    height: 24px;
+    margin-right: 12px;
+    vertical-align: middle;
+}
+
+.about-section,
+.skills-section,
+.contact-section {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.about-section .about {
+    flex: 1;
+    align-items: center;
+    width: 100%;
+}
+
+
+.edu {
+    display: flex;
+    flex-direction: column;
+}
+
+.edu .box {
+    flex: 1;
+    margin-bottom: 0;
+}
+
+.timeline h3:not(:first-child) {
+    margin-top: 16px;
+}
+
+.timeline p {
+    margin: 0;
+}
+
+
+.skills {
+    flex: 1;
+    align-content: center;
+    width: 100%;
+}
+
+
+.contact-section .two {
+    flex: 1;
+    align-items: center;
+    width: 100%;
+}
+
+
+.social {
+    text-align: center;
+}
+
+.social .icon {
+    margin: 0 10px;
+}
